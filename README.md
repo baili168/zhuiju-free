@@ -2,30 +2,30 @@
 
 # Awesome Zhuiju Free
 
-### 免费无广告的追剧资源指南
+### 影视资源与播放工具导航
 
 <p>
   <strong>收录范围</strong><br>
   🎬 在线影视 · 影视APP · 网盘搜索<br>
-  📦 磁力BT/字幕 · TVBox/影视仓接口<br>
-  📡 IPTV直播源 · 会员拼团 · 开源项目
+  📦 磁力BT · 字幕 · TVBox/影视仓<br>
+  📡 IPTV · 开源播放器
 </p>
 
 <p><sub>━━━━━━━━━━━━━━━━━━━━</sub></p>
 
 <p>
-  <strong>项目亮点</strong><br>
-  🔍 人工精选，免费无广告资源<br>
-  ✅ 每天自动检测，资源是否可用<br>
-  🔓 完全开源，社区共同维护
+  <strong>维护方式</strong><br>
+  🔍 人工整理，公开来源、评分与风险<br>
+  ✅ 每日检测主页连通性，不代表完整体验<br>
+  🔓 数据公开，欢迎通过 Issue 推荐和纠错
 </p>
 
 <p align="center">
-  <a href="https://baili168.github.io/zhuiju-free/"><img src="https://img.shields.io/badge/网站-追剧资源导航-0A66C2?style=flat-square" alt="网站 追剧资源导航" height="24"></a>
+  <a href="https://baili.loc.cc/"><img src="https://img.shields.io/badge/网站-追剧资源导航-0A66C2?style=flat-square" alt="网站 追剧资源导航" height="24"></a>
   <!-- resource-count:start -->
-<a href="resources/resources.json"><img src="https://img.shields.io/badge/已收录-115_个资源-00A98F?style=flat-square" alt="已收录 115 个资源" height="24"></a>
+<a href="resources/resources.json"><img src="https://img.shields.io/badge/已收录-124_个资源-00A98F?style=flat-square" alt="已收录 124 个资源" height="24"></a>
 <!-- resource-count:end -->
-  <a href="https://github.com/baili168/zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--16-00B4D8?style=flat-square" alt="检测时间 2026-12-16" height="24"></a>
+  <a href="https://github.com/baili168/zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--17-00B4D8?style=flat-square" alt="检测时间 2026-12-17" height="24"></a>
   <a href="https://github.com/baili168/zhuiju-free/stargazers"><img src="https://img.shields.io/github/stars/baili168/zhuiju-free?style=flat-square&label=Stars&color=F7B801" alt="GitHub Stars" height="24"></a>
   <a href="https://github.com/baili168/zhuiju-free/forks"><img src="https://img.shields.io/github/forks/baili168/zhuiju-free?style=flat-square&label=Forks&color=38BDF8" alt="GitHub Forks" height="24"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/许可证-CC_BY_4.0-6F42C1?style=flat-square" alt="许可证 CC BY 4.0" height="24"></a>
@@ -47,29 +47,19 @@
 
 ---
 
-## 为什么选这份指南
-
-| | 广告 | 资源失效 | 是否开源 | 参与贡献 |
-|---|:---:|:---:|:---:|:---:|
-| 普通导航站 | ❌ 有 | ❌ 无人管 | ❌ 否 | ❌ 不行 |
-| 本项目 | ✅ 无，纯净追剧 | ✅ 每日自动检测 | ✅ 是，数据公开 | ✅ Issue 直接提交 |
-
----
-
 ## 精选资源
 
 <!-- featured-resources:start -->
 <p align="center">
-  <a href="#在线影视"><img src="https://img.shields.io/badge/在线影视-50-0A66C2?style=flat-square" alt="在线影视"></a>
+  <a href="#在线影视"><img src="https://img.shields.io/badge/在线影视-53-0A66C2?style=flat-square" alt="在线影视"></a>
   <a href="#影视app"><img src="https://img.shields.io/badge/影视APP-3-00A98F?style=flat-square" alt="影视APP"></a>
   <a href="#网盘资源搜索"><img src="https://img.shields.io/badge/网盘搜索-4-4285F4?style=flat-square" alt="网盘资源搜索"></a>
-  <a href="#磁力-bt"><img src="https://img.shields.io/badge/磁力%26_BT-16-F7B801?style=flat-square" alt="磁力& BT"></a>
+  <a href="#磁力-bt"><img src="https://img.shields.io/badge/磁力%26_BT-17-F7B801?style=flat-square" alt="磁力& BT"></a>
   <a href="#字幕资源"><img src="https://img.shields.io/badge/字幕资源-3-6F42C1?style=flat-square" alt="字幕资源"></a>
-  <a href="#tvbox影视仓空壳"><img src="https://img.shields.io/badge/TVBox%2F影视仓空壳-7-00B4D8?style=flat-square" alt="TVBox/影视仓空壳"></a>
+  <a href="#tvbox影视仓空壳"><img src="https://img.shields.io/badge/TVBox%2F影视仓空壳-8-00B4D8?style=flat-square" alt="TVBox/影视仓空壳"></a>
   <a href="#tvbox影视仓配置地址"><img src="https://img.shields.io/badge/TVBox%2F影视仓接口-15-38BDF8?style=flat-square" alt="TVBox/影视仓配置地址"></a>
   <a href="#直播源"><img src="https://img.shields.io/badge/直播源-1-E91E63?style=flat-square" alt="直播源"></a>
-  <a href="#会员拼团"><img src="https://img.shields.io/badge/会员拼团-0-F97316?style=flat-square" alt="会员拼团"></a>
-  <a href="#开源项目"><img src="https://img.shields.io/badge/开源项目-15-181717?style=flat-square" alt="开源项目"></a>
+  <a href="#开源项目"><img src="https://img.shields.io/badge/开源项目-19-181717?style=flat-square" alt="开源项目"></a>
 </p>
 
 <details>
@@ -87,6 +77,8 @@
 
 | 资源 | 简介 | 推荐指数 | 状态 | 检测时间 |
 | --- | --- | :---: | :---: | :---: |
+| [剧场tv](<https://www.juchangtv.cc/>) | 热门短剧与剧集（@zuixindizhi001贡献） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:juchangtv-cc-76 -->🟢&#8288;可&#8288;访问<!-- /availability:juchangtv-cc-76 --> | <!-- availability-date:juchangtv-cc-76 -->2026&#8209;12&#8209;17<!-- /availability-date:juchangtv-cc-76 --> |
+| [好片严选](<https://haopianwang.com>) | 剔除澳门赌场/棋牌劣质源 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:haopianwang -->🟢&#8288;可&#8288;访问<!-- /availability:haopianwang --> | <!-- availability-date:haopianwang -->2026&#8209;12&#8209;17<!-- /availability-date:haopianwang --> |
 | [美剧2046](<https://mj2046.com/>) | 无广告美剧，提供iOS/安卓客户端 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:mj2046 -->🟢&#8288;可&#8288;访问<!-- /availability:mj2046 --> | <!-- availability-date:mj2046 -->2026&#8209;12&#8209;17<!-- /availability-date:mj2046 --> |
 | [ZIP0](<https://zip0.com/?r=KBDIG8>) | 在线影视搜索与播放 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:zip0 -->🟢&#8288;可&#8288;访问<!-- /availability:zip0 --> | <!-- availability-date:zip0 -->2026&#8209;12&#8209;17<!-- /availability-date:zip0 --> |
 | [剧OK](<https://juok3.top/>) | 最新电视剧、最新电影 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:juok -->🔴&#8288;无法&#8288;访问<!-- /availability:juok --> | <!-- availability-date:juok -->2026&#8209;12&#8209;17<!-- /availability-date:juok --> |
@@ -122,6 +114,7 @@
 | [金牌影视](<https://www.vv3nwjk.com>) | 全网VIP资源（需梯子） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:jpyy -->🔴&#8288;无法&#8288;访问<!-- /availability:jpyy --> | <!-- availability-date:jpyy -->2026&#8209;12&#8209;17<!-- /availability-date:jpyy --> |
 | [937影视](<https://www.937tv.vip>) | 看全网影视剧（需梯子） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:tv-937 -->🔴&#8288;无法&#8288;访问<!-- /availability:tv-937 --> | <!-- availability-date:tv-937 -->2026&#8209;12&#8209;17<!-- /availability-date:tv-937 --> |
 | [注视影视](<https://gaze.red/>) | 国内海外影视剧资源（需梯子） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:gaze-red -->🟡&#8288;访问&#8288;受限<!-- /availability:gaze-red --> | <!-- availability-date:gaze-red -->2026&#8209;12&#8209;17<!-- /availability-date:gaze-red --> |
+| [映像星球](<https://www.yxxq25.cc/>) | 蓝光高分电影剧集（@zuixindizhi001贡献） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:yxxq25-cc-74 -->🟢&#8288;可&#8288;访问<!-- /availability:yxxq25-cc-74 --> | <!-- availability-date:yxxq25-cc-74 -->2026&#8209;12&#8209;17<!-- /availability-date:yxxq25-cc-74 --> |
 | [宅男影视](<https://zndy.top/>) | 想看就看 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:zndy -->🟢&#8288;可&#8288;访问<!-- /availability:zndy --> | <!-- availability-date:zndy -->2026&#8209;12&#8209;17<!-- /availability-date:zndy --> |
 | [奈飞工厂](<https://naifei.fyi/>) | 国区可访问，资源无广 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:naifei-fyi-19 -->🔴&#8288;无法&#8288;访问<!-- /availability:naifei-fyi-19 --> | <!-- availability-date:naifei-fyi-19 -->2026&#8209;12&#8209;17<!-- /availability-date:naifei-fyi-19 --> |
 | [光速影视](<https://www.yingshiso.link/>) | 作为备选，纯净无广告 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:guangsu-yingshi -->🟢&#8288;可&#8288;访问<!-- /availability:guangsu-yingshi --> | <!-- availability-date:guangsu-yingshi -->2026&#8209;12&#8209;17<!-- /availability-date:guangsu-yingshi --> |
@@ -194,6 +187,7 @@
 
 | 资源 | 简介 | 推荐指数 | 状态 | 检测时间 |
 | --- | --- | :---: | :---: | :---: |
+| [4k观影](<https://gy4k.top>) | 免费磁力链接电影下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:gy4k -->🟢&#8288;可&#8288;访问<!-- /availability:gy4k --> | <!-- availability-date:gy4k -->2026&#8209;12&#8209;17<!-- /availability-date:gy4k --> |
 | [BD影视聚合](<https://www.juhebd.com/>) | 最新高清电影电视剧下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:juhebd -->🟡&#8288;访问&#8288;受限<!-- /availability:juhebd --> | <!-- availability-date:juhebd -->2026&#8209;12&#8209;17<!-- /availability-date:juhebd --> |
 | [BD电影首发](<https://www.bdflixs.com/>) | 4K蓝光高清电影更新 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:bdflixs -->🔴&#8288;无法&#8288;访问<!-- /availability:bdflixs --> | <!-- availability-date:bdflixs -->2026&#8209;12&#8209;17<!-- /availability-date:bdflixs --> |
 | [找电影时光](<https://www.ldysg.win/>) | 影视高清晰无水印下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:ldysg -->🟢&#8288;可&#8288;访问<!-- /availability:ldysg --> | <!-- availability-date:ldysg -->2026&#8209;12&#8209;17<!-- /availability-date:ldysg --> |
@@ -227,6 +221,7 @@
 
 | 资源 | 简介 | 推荐指数 | 状态 | 检测时间 |
 | --- | --- | :---: | :---: | :---: |
+| [影视Box合集](<https://b.zhuiju.me/p/34>) | 空壳安装包大合集，长期更新 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:yingshi-box-collection -->🟢&#8288;可&#8288;访问<!-- /availability:yingshi-box-collection --> | <!-- availability-date:yingshi-box-collection -->2026&#8209;12&#8209;17<!-- /availability-date:yingshi-box-collection --> |
 | [影视仓](<https://b.zhuiju.me/archives/15/>) | 基于 TVBox 二次开发，魔改版本里知名度最高 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:yingshicang-player -->🟢&#8288;可&#8288;访问<!-- /availability:yingshicang-player --> | <!-- availability-date:yingshicang-player -->2026&#8209;12&#8209;17<!-- /availability-date:yingshicang-player --> |
 | [FongMi 蜂蜜](<https://b.zhuiju.me/archives/16/>) | 基于 CatVod 二开 ，支持Android TV和手机 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:fongmi-fengmi -->🟢&#8288;可&#8288;访问<!-- /availability:fongmi-fengmi --> | <!-- availability-date:fongmi-fengmi -->2026&#8209;12&#8209;17<!-- /availability-date:fongmi-fengmi --> |
 | [OK影视](<https://b.zhuiju.me/archives/17/>) | OK影视版 = FongMi蜂蜜版 + 各种新功能 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:ok-yingshi-player -->🟢&#8288;可&#8288;访问<!-- /availability:ok-yingshi-player --> | <!-- availability-date:ok-yingshi-player -->2026&#8209;12&#8209;17<!-- /availability-date:ok-yingshi-player --> |
@@ -269,12 +264,6 @@
 
 <p align="right"><a href="#精选资源">返回分类导航</a></p>
 
-### 会员拼团
-
-_等待首条通过验证的精选资源。你可以 [推荐一个资源](https://github.com/baili168/zhuiju-free/issues/new?template=resource.yml)。_
-
-<p align="right"><a href="#精选资源">返回分类导航</a></p>
-
 ### 开源项目
 
 | 资源 | 简介 | star数 | 仓库更新时间 |
@@ -293,7 +282,11 @@ _等待首条通过验证的精选资源。你可以 [推荐一个资源](https:
 | [SeleneTV](<https://github.com/MoonTechLab/Selene>) | MoonTV v100/Helios 后端客户端 | 2,687 | 2026-05-25 |
 | [WebHomeTV](<https://github.com/fish2018/webhtv>) | 基于 FongMi/CatVod 二开的 Android 影音应用 | 2,028 | 2026-12-14 |
 | [WebHomeTV2](<https://github.com/Silent1566/webhtv>) | 基于 WebHomeTV 二开，支持 TMDB 海报 | 880 | 2026-12-14 |
+| [修狗TV](<https://github.com/qfw66/xiugou-tv>) | 兼容 TVBox 配置的 Windows 影视播放器 | 637 | 2026-12-12 |
+| [CineFlow](<https://github.com/incldue/CineFlow>) | 解决无115网盘等点播观影问题 | 622 | 2026-12-05 |
+| [nTv 直播软件](<https://github.com/buhanzhe/NativeWasmTv>) | 横屏直播播放器 | 600 | 2026-12-11 |
 | [sky-tv](<https://github.com/sky22333/sky-tv>) | 现代化跨平台视频播放器空壳应用 | 152 | 2026-10-03 |
+| [猫窝 Meow](<https://github.com/upchr/meow>) | GPL3.0 开源跨端影视客户端宿主 | 41 | 2026-12-14 |
 
 <p align="right"><a href="#精选资源">返回分类导航</a></p>
 <!-- featured-resources:end -->
@@ -336,7 +329,6 @@ _等待首条通过验证的精选资源。你可以 [推荐一个资源](https:
 | 找字幕 | [字幕资源](#字幕资源) | 外语片、冷门片版本匹配，注意字幕来源和下载安全 |
 | 电视端播放 | [TVBox/影视仓空壳](#tvbox影视仓空壳)、[直播源](#直播源) | 电视盒子、NAS、客厅播放，注意插件和直播源可信度 |
 | 配置影视仓 | [TVBox/影视仓配置地址](#tvbox影视仓配置地址) | 影视仓、TVBox 快速导入配置，注意来源、稳定性和安全 |
-| 省会员费用 | [会员拼团](#会员拼团) | 正规会员合租或优惠信息，注意支付规则、账号归属和售后 |
 | 找开源工具 | [开源项目](#开源项目) | 自建、部署或二次开发影视工具，注意活跃度和维护门槛 |
 
 ## 怎么看评分
@@ -390,6 +382,11 @@ _等待首条通过验证的精选资源。你可以 [推荐一个资源](https:
   <tbody>
 <tr>
 <td align="center" width="96">
+  <a href="https://github.com/zuixindizhi001"><img src="https://images.weserv.nl/?url=github.com/zuixindizhi001.png&h=96&w=96&fit=cover&mask=circle" width="56" height="56" alt="@zuixindizhi001"></a><br>
+  <sub><strong>@zuixindizhi001</strong></sub><br>
+  <sub>2 个资源</sub>
+</td>
+<td align="center" width="96">
   <a href="https://github.com/laoma2053"><img src="https://images.weserv.nl/?url=github.com/laoma2053.png&h=96&w=96&fit=cover&mask=circle" width="56" height="56" alt="@laoma2053"></a><br>
   <sub><strong>@laoma2053</strong></sub><br>
   <sub>1 个资源</sub>
@@ -414,16 +411,31 @@ _等待首条通过验证的精选资源。你可以 [推荐一个资源](https:
   <sub><strong>@sky22333</strong></sub><br>
   <sub>1 个资源</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="96">
   <a href="https://github.com/Function21"><img src="https://images.weserv.nl/?url=github.com/Function21.png&h=96&w=96&fit=cover&mask=circle" width="56" height="56" alt="@Function21"></a><br>
   <sub><strong>@Function21</strong></sub><br>
   <sub>1 个资源</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="96">
   <a href="https://github.com/xwx6164"><img src="https://images.weserv.nl/?url=github.com/xwx6164.png&h=96&w=96&fit=cover&mask=circle" width="56" height="56" alt="@xwx6164"></a><br>
   <sub><strong>@xwx6164</strong></sub><br>
+  <sub>1 个资源</sub>
+</td>
+<td align="center" width="96">
+  <a href="https://github.com/goodsand"><img src="https://images.weserv.nl/?url=github.com/goodsand.png&h=96&w=96&fit=cover&mask=circle" width="56" height="56" alt="@goodsand"></a><br>
+  <sub><strong>@goodsand</strong></sub><br>
+  <sub>1 个资源</sub>
+</td>
+<td align="center" width="96">
+  <a href="https://github.com/incldue"><img src="https://images.weserv.nl/?url=github.com/incldue.png&h=96&w=96&fit=cover&mask=circle" width="56" height="56" alt="@incldue"></a><br>
+  <sub><strong>@incldue</strong></sub><br>
+  <sub>1 个资源</sub>
+</td>
+<td align="center" width="96">
+  <a href="https://github.com/upchr"><img src="https://images.weserv.nl/?url=github.com/upchr.png&h=96&w=96&fit=cover&mask=circle" width="56" height="56" alt="@upchr"></a><br>
+  <sub><strong>@upchr</strong></sub><br>
   <sub>1 个资源</sub>
 </td>
 </tr>
@@ -433,23 +445,17 @@ _等待首条通过验证的精选资源。你可以 [推荐一个资源](https:
 <p align="center"><sub>仅展示通过审核并进入资源库的社区推荐者。</sub></p>
 <!-- community-contributors:end -->
 
-## 项目原则
-
-- **持续验证**：收录不是结束，每条记录都应展示最后验证日期。
-- **公开透明**：评分、风险、状态变化和投诉处理均保留记录。
-- **如实描述**：不因合作、广告或个人偏好修改评分。
-- **只做指引**：不托管、不上传、不复制、不销售第三方影视内容。
-- **及时处理**：收到有效权利通知、安全报告或失效反馈后及时复核。
-
 ## 免责声明
 
 本项目仅提供资源索引、体验记录与风险提示，不对第三方网站的合法性、可用性或安全性作保证。访问第三方网站前，请遵守所在地法律、内容许可和服务条款，并自行判断风险。
 
 如果你是权利人，认为某条收录不当，请通过 [权利人请求模板](https://github.com/baili168/zhuiju-free/issues/new?template=rights-holder-request.yml) 联系。项目会公开记录请求与处理结果，但不会公开不必要的个人信息。
 
-## 开源协议
+## 来源与开源协议
 
-本项目采用 [CC BY 4.0](LICENSE) 授权。你可以在保留署名与许可说明的前提下自由分享、修改与再分发。
+本项目基于 [laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free) 维护与改编，并遵循其 [CC BY 4.0](LICENSE) 许可。再利用时请保留原项目署名与来源，并说明你做过的修改；本分支的改动可查看 Git 提交记录，资源条目的来源与提交者见 [`resources/resources.json`](resources/resources.json)。
+
+本仓库的许可不涵盖第三方网站、软件或影视内容；这些内容仍受各自的许可、服务条款和所在地法律约束。
 
 ## 友情链接
 
@@ -466,15 +472,3 @@ _等待首条通过验证的精选资源。你可以 [推荐一个资源](https:
 </a>
 
 ---
-
-<div align="center">
-
-### 追剧不踩坑，资源有人测
-
-如果这个项目对你有帮助，欢迎给我们一个 ⭐ Star！
-
-**[查看资源](#精选资源)** · **[推荐资源](https://github.com/baili168/zhuiju-free/issues/new?template=resource.yml)** · **[报告失效](https://github.com/baili168/zhuiju-free/issues/new?template=broken-link.yml)**
-
-Built with ❤️ by [baili168](https://github.com/baili168)
-
-</div>

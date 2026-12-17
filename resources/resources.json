@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-17",
   "resources": [
     {
       "id": "no-video",
@@ -5262,6 +5262,412 @@
         "added_at": "2026-09-13"
       },
       "featured": true
+    },
+    {
+      "id": "haopianwang",
+      "name": "好片严选",
+      "url": "https://haopianwang.com",
+      "category": "online_video",
+      "summary": "剔除澳门赌场/棋牌劣质源",
+      "summary_short": "剔除澳门赌场/棋牌劣质源",
+      "tags": [
+        "在线影视"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "unknown",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "pending",
+        "last_checked": "2026-11-27",
+        "method": "manual",
+        "notes": "按维护者提供的名称、网址、简介及五星要求收录。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-11-27"
+      },
+      "featured": true,
+      "featured_order": 2
+    },
+    {
+      "id": "gy4k",
+      "name": "4k观影",
+      "url": "https://gy4k.top",
+      "category": "magnet_search",
+      "summary": "免费磁力链接电影下载",
+      "summary_short": "免费磁力链接电影下载",
+      "tags": [
+        "磁力",
+        "电影"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-13",
+        "method": "manual",
+        "notes": "按维护者提供的信息收录，推荐指数 5 星。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-12-13"
+      },
+      "featured": true
+    },
+    {
+      "id": "juchangtv-cc-76",
+      "name": "剧场tv",
+      "url": "https://www.juchangtv.cc/",
+      "category": "online_video",
+      "summary": "热门短剧与剧集（@zuixindizhi001贡献）",
+      "summary_short": "热门短剧与剧集（@zuixindizhi001贡献）",
+      "tags": [
+        "在线影视"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-11",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-10，中国大陆。 维护者补充：星级标为  5星 提交者风险说明：站长自荐（已披露利益关系）；免费在线播放、无强制登录与诱导下载；请遵守当地法律法规。 维护者于2026-12-11明确要求五星、修正简介并置顶；非重新实测。"
+      },
+      "source": {
+        "submitted_by": "@zuixindizhi001",
+        "added_at": "2026-12-11"
+      },
+      "featured": true,
+      "featured_order": 1
+    },
+    {
+      "id": "yxxq25-cc-74",
+      "name": "映像星球",
+      "url": "https://www.yxxq25.cc/",
+      "category": "online_video",
+      "summary": "蓝光高分电影剧集（@zuixindizhi001贡献）",
+      "summary_short": "蓝光高分电影剧集（@zuixindizhi001贡献）",
+      "tags": [
+        "在线影视"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-11",
+        "method": "manual",
+        "notes": "依据Issue #74及维护者2026-12-11要求补录，四星；原自动发布在推送阶段失败。仅核对提交资料，未重新测试播放。"
+      },
+      "source": {
+        "submitted_by": "@zuixindizhi001",
+        "added_at": "2026-12-11"
+      },
+      "featured": true
+    },
+    {
+      "id": "yingshi-box-collection",
+      "name": "影视Box合集",
+      "url": "https://b.zhuiju.me/p/34",
+      "category": "player",
+      "summary": "空壳安装包大合集，长期更新",
+      "summary_short": "空壳安装包大合集，长期更新",
+      "tags": [
+        "TVBox",
+        "影视仓",
+        "Android TV"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "unknown",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "verified",
+        "last_checked": "2026-11-27",
+        "method": "manual",
+        "notes": "已核对文章可访问，正文包含 6 款软件的 24 个网盘入口。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-11-27"
+      },
+      "featured": true,
+      "featured_order": 1
+    },
+    {
+      "id": "github-com-49",
+      "name": "nTv 直播软件",
+      "url": "https://github.com/buhanzhe/NativeWasmTv",
+      "category": "open_source",
+      "summary": "横屏直播播放器",
+      "summary_short": "横屏直播播放器",
+      "tags": [
+        "开源项目"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "unknown",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "low"
+      },
+      "verification": {
+        "status": "recommended",
+        "last_checked": "2026-10-23",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-10-23 中国大陆。 维护者补充：简介修改为：横屏直播播放器\n资源名称修改为：nTv 直播软件 提交者风险说明：未知"
+      },
+      "source": {
+        "submitted_by": "@goodsand",
+        "added_at": "2026-10-23"
+      },
+      "featured": true,
+      "github": {
+        "full_name": "buhanzhe/NativeWasmTv",
+        "stars": 600,
+        "pushed_at": "2026-12-11T10:11:37Z"
+      }
+    },
+    {
+      "id": "xiugou-tv",
+      "name": "修狗TV",
+      "url": "https://github.com/qfw66/xiugou-tv",
+      "category": "open_source",
+      "summary": "面向 Windows 10/11 x64 的桌面影视聚合播放器，兼容 TVBox 配置与 spider 插件，支持点播和直播；需自行导入内容源。",
+      "summary_short": "兼容 TVBox 配置的 Windows 影视播放器",
+      "tags": [
+        "开源项目",
+        "Windows",
+        "TVBox"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "free",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 3,
+        "speed": 3,
+        "clean": 3,
+        "stable": 3,
+        "ease": 3
+      },
+      "risks": {
+        "copyright": "unknown",
+        "safety": "unknown",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "recommended",
+        "last_checked": "2026-10-31",
+        "method": "manual",
+        "notes": "按维护者要求收录，已查阅项目 README、GPL-3.0 许可和 GitHub API 元数据；软件不提供内容源，未安装测试播放功能；能力评分暂按中性 3 分占位，不代表实测评价。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-10-31"
+      },
+      "featured": true,
+      "github": {
+        "full_name": "qfw66/xiugou-tv",
+        "stars": 637,
+        "pushed_at": "2026-12-12T15:42:42Z"
+      }
+    },
+    {
+      "id": "github-com-59",
+      "name": "CineFlow",
+      "url": "https://github.com/incldue/CineFlow",
+      "category": "open_source",
+      "summary": "解决无115网盘等点播观影问题",
+      "summary_short": "解决无115网盘等点播观影问题",
+      "tags": [
+        "开源项目"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "unknown",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "low"
+      },
+      "verification": {
+        "status": "recommended",
+        "last_checked": "2026-11-13",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-11-13，中国大陆。 提交者风险说明：已解决广告过滤\n播放源为第三方片源，已告知用户并提供自定义第三方片源导入"
+      },
+      "source": {
+        "submitted_by": "@incldue",
+        "added_at": "2026-11-27"
+      },
+      "featured": true,
+      "github": {
+        "full_name": "incldue/CineFlow",
+        "stars": 622,
+        "pushed_at": "2026-12-05T11:10:12Z"
+      }
+    },
+    {
+      "id": "github-com-72",
+      "name": "猫窝 Meow",
+      "url": "https://github.com/upchr/meow",
+      "category": "open_source",
+      "summary": "GPL3.0 开源跨端影视客户端宿主",
+      "summary_short": "GPL3.0 开源跨端影视客户端宿主",
+      "tags": [
+        "开源项目"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "unknown",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "low"
+      },
+      "verification": {
+        "status": "recommended",
+        "last_checked": "2026-12-08",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-08，中国大陆。 提交者风险说明：- 广告/跳转/诱导下载：无。项目不含任何影视内容或站点数据，不内置任何 APK 下载诱导。\n- 隐私：不需要登录，不收集账号信息；后端地址与源配置均由用户自行导入。\n- 版权：本项目是空壳播放器，内容全部来自用户自行导入的第三方源，项目本身不提供任何资源。\n- 支付：无付费、无捐赠入口。\n- 说明：源码完全公开可审计（GPL-3.0），Release 包由 GitHub Actions 从公开源码构建。"
+      },
+      "source": {
+        "submitted_by": "@upchr",
+        "added_at": "2026-12-11"
+      },
+      "featured": true,
+      "github": {
+        "full_name": "upchr/meow",
+        "stars": 41,
+        "pushed_at": "2026-12-13T23:55:26Z"
+      }
     }
   ]
 }

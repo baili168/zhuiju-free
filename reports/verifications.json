@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-09-13",
+  "updated_at": "2026-12-17",
   "records": [
     {
       "id": "verify-20260606-initial",
@@ -904,6 +904,29 @@
       },
       "result": "pending_review",
       "notes": "根据用户补充收录 美剧2046（https://mj2046.com/）。推荐指数 5 星：专门看美剧、无广告、提供 iOS 和安卓客户端；本站为防失联发布页。本地抽查返回 200 且内容符合描述，最终状态以 GitHub Actions 自动检测为准。"
+    },
+    {
+      "id": "verify-20261217-upstream-selected",
+      "resource_ids": [
+        "haopianwang",
+        "gy4k",
+        "juchangtv-cc-76",
+        "yxxq25-cc-74",
+        "yingshi-box-collection",
+        "github-com-49",
+        "xiugou-tv",
+        "github-com-59",
+        "github-com-72"
+      ],
+      "checked_at": "2026-12-17",
+      "checked_by": "maintainer",
+      "method": "mixed",
+      "environment": {
+        "region": "unspecified",
+        "network": "upstream metadata + public web check"
+      },
+      "result": "selected_for_sync",
+      "notes": "从 laoma528/awesome-zhuiju-free 同步。网页资源已做公开页面检查；开源项目已核对 GitHub 公开仓库元数据。保留上游评分与风险字段，不将上游未实测内容解释为本地独立背书。"
     }
   ]
 }

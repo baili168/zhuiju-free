@@ -1097,6 +1097,61 @@
       "checked_at": "2026-12-17T06:51:05.436Z",
       "attempts": 1,
       "error": null
+    },
+    {
+      "resource_id": "haopianwang",
+      "url": "https://haopianwang.com",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://haopianwang.com/",
+      "response_ms": null,
+      "checked_at": "2026-12-17T12:52:37.811Z",
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "resource_id": "gy4k",
+      "url": "https://gy4k.top",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://gy4k.top/",
+      "response_ms": null,
+      "checked_at": "2026-12-17T12:52:37.811Z",
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "resource_id": "juchangtv-cc-76",
+      "url": "https://www.juchangtv.cc/",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.juchangtv.cc/",
+      "response_ms": null,
+      "checked_at": "2026-12-17T12:52:37.811Z",
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "resource_id": "yxxq25-cc-74",
+      "url": "https://www.yxxq25.cc/",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.yxxq25.cc/",
+      "response_ms": null,
+      "checked_at": "2026-12-17T12:52:37.811Z",
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "resource_id": "yingshi-box-collection",
+      "url": "https://b.zhuiju.me/p/34",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://b.zhuiju.me/p/34",
+      "response_ms": null,
+      "checked_at": "2026-12-17T12:52:37.811Z",
+      "attempts": 1,
+      "error": null
     }
   ]
 }

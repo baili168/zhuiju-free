@@ -499,11 +499,14 @@ if (updatedVerificationsText !== verificationsText) {
 const resourcesData = JSON.parse(resourcesText);
 const availabilityData = JSON.parse(await readFile(availabilityPath, "utf8"));
 const featuredResources = resourcesData.resources.filter((resource) => resource.featured);
+const activeCategories = categories.filter((category) =>
+  featuredResources.some((resource) => resource.category === category.id)
+);
 const availabilityById = new Map(
   availabilityData.results.map((result) => [result.resource_id, result])
 );
 
-const badges = categories
+const badges = activeCategories
   .map((category) => {
     const count = featuredResources.filter((resource) => resource.category === category.id).length;
     return `  <a href="#${anchorFor(category.name)}"><img src="https://img.shields.io/badge/${category.badge}-${count}-${category.color}?style=flat-square" alt="${category.name}"></a>`;
@@ -526,7 +529,7 @@ ${badges}
 
 </details>
 
-${categories
+${activeCategories
   .map((category) => categorySection(category, featuredResources, availabilityById))
   .join("\n\n")}
 ${endMarker}`;
@@ -553,9 +556,9 @@ updatedReadme = replaceMarkedBlock(
 );
 
 const headerBadgesPattern =
-  /<p align="center">\r?\n  <a href="https:\/\/baili168\.github\.io\/zhuiju-free\/">[\s\S]*?<\/p>/;
+  /<p align="center">\r?\n  <a href="https:\/\/baili\.loc\.cc\/">[\s\S]*?<\/p>/;
 const headerBadges = `<p align="center">
-  <a href="https://baili168.github.io/zhuiju-free/"><img src="https://img.shields.io/badge/网站-追剧资源导航-0A66C2?style=flat-square" alt="网站 追剧资源导航" height="24"></a>
+  <a href="https://baili.loc.cc/"><img src="https://img.shields.io/badge/网站-追剧资源导航-0A66C2?style=flat-square" alt="网站 追剧资源导航" height="24"></a>
   ${countBadge}
   <a href="https://github.com/baili168/zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-${badgePathDate(availabilityDate)}-00B4D8?style=flat-square" alt="检测时间 ${availabilityDate}" height="24"></a>
   <a href="https://github.com/baili168/zhuiju-free/stargazers"><img src="https://img.shields.io/github/stars/baili168/zhuiju-free?style=flat-square&label=Stars&color=F7B801" alt="GitHub Stars" height="24"></a>
