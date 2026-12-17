@@ -291,31 +291,6 @@
 <p align="right"><a href="#精选资源">返回分类导航</a></p>
 <!-- featured-resources:end -->
 
-## 加入追剧社群
-
-想交流资源、反馈失效或获取更新，可以加入 TG 群组。
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th nowrap>TG 群组</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        <a href="https://t.me/zhuijume"><img src="resources/images/tg-zhuijume.jpg" alt="追剧 TG 群组二维码" width="260"></a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" nowrap><strong>Telegram：@zhuijume</strong></td>
-    </tr>
-    <tr>
-      <td align="center" nowrap><a href="https://t.me/zhuijume">加入 TG 群组</a></td>
-    </tr>
-  </tbody>
-</table>
-
 ## 怎么快速选择
 
 如果你只是想尽快找到合适入口，可以先按用途筛选，再看推荐指数、状态和检测时间。
@@ -373,10 +348,10 @@
 - [`reports/verifications.json`](reports/verifications.json)：历史验证记录
 - [`reports/notices.json`](reports/notices.json)：投诉与处理记录
 
-## 社区贡献者
+## 上游资源来源
 
 <!-- community-contributors:start -->
-<p align="center">感谢这些朋友通过 Issue 推荐资源，并在维护者确认后参与共建。</p>
+<p align="center">以下账号是原项目资源库记录的推荐者，保留这些来源信息以致谢原项目贡献；这不表示他们参与或背书本 fork。</p>
 
 <table align="center">
   <tbody>
@@ -442,7 +417,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>仅展示通过审核并进入资源库的社区推荐者。</sub></p>
+<p align="center"><sub>仅展示原始资源数据中标记的推荐来源。</sub></p>
 <!-- community-contributors:end -->
 
 ## 免责声明
